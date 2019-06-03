@@ -5,7 +5,9 @@
 para que público seriam os cursos? todos pra quem nem sabe o que são parenteses?
 ou fazemos um para os que já tem o treinamento básico?
 
-* **Introdução ao Emacs Lisp:** noções básicas de Emacs Lisp, e construção de um modo interativo baseado no pacote `comint` [ voluntário: jpellegrini ]
+* **Introdução ao Emacs Lisp:** noções básicas de Emacs Lisp, e construção de um modo interativo baseado no pacote `comint`.
+requisito: saber programar; disposição e ausência de preconceito para conhecer um editor/IDE/sistema-operacional diferente.
+[ voluntário: **jpellegrini** ]
 * **Introdução ao Common Lisp**?
 * **Introdução ao Scheme**?
 * **Construindo seu próprio Lisp**?
