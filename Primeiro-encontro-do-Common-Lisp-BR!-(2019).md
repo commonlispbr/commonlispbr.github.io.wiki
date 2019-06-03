@@ -17,6 +17,8 @@ requisito: saber programar; disposição e ausência de preconceito para conhece
 
 * **Explorando continuações em Scheme e Common Lisp** [ jpellegrini -- talvez, se conseguir organizar ]
 
+## Culturais
+
 # Cronograma
 
 # Palestrantes
