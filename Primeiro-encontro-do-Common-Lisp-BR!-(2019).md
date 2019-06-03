@@ -2,8 +2,9 @@
 
 ## Minicursos / Oficinas
 
-* Introdução ao Common Lisp?
-* Construindo seu próprio Lisp?
+* **Introdução ao Emacs Lisp:** noções básicas de Emacs Lisp, e construção de um modo interativo baseado no pacote `comint`
+* **Introdução ao Common Lisp**?
+* **Construindo seu próprio Lisp**?
 
 ## Palestras
 
