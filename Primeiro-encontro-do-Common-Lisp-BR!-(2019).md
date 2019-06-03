@@ -1,5 +1,12 @@
 # Atividades
 
+## Minicursos / Oficinas
+
+* Introdução ao Common Lisp?
+* Construindo seu próprio Lisp?
+
+## Palestras
+
 # Cronograma
 
 # Palestrantes
