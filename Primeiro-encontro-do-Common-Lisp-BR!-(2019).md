@@ -33,3 +33,13 @@ requisito: saber programar; disposição e ausência de preconceito para conhece
 
 > Acredito que a primeira coisa que deveria ter é algum tipo de oficina para a linguagem. Tem gente que não conhece um parêntese de Lisp, outros só repetem o meme do herp derp parênteses derp ilegível.
 -- Lucas Vieira
+
+> Manoel Vilela:
+Eu queria assistir uma talk de hacking com common lisp, tipo aquela do process hacking. Misturar C com Common Lisp. Algo em real time fazendo com um caso real, tipo um jogo num emulador ou algo parecido.
+
+> Manoel Vilela:
+Vamos colocar labels nos tópicos
+beginners
+experienced
+advanced
+Pra termos uma ideia melhor do público alvo
