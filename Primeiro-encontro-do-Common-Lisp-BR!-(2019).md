@@ -10,7 +10,7 @@ requisito: saber programar; disposição e ausência de preconceito para conhece
 [ voluntário: **jpellegrini** ]
 * **Introdução ao Common Lisp**?
 * **Introdução ao Scheme**?
-* **Construindo seu próprio Lisp**?
+* **Construindo seu próprio Lisp**? (duas opções: um interpretador, para algo mais cinceitual; ou um compilador -- uma versão stripped-down e mais mào-na-massa do 90-minute-Scheme-to-C-compiler)
 
 
 ## Palestras
