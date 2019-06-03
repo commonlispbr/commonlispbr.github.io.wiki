@@ -2,13 +2,18 @@
 
 ## Minicursos / Oficinas
 
+para que público seriam os cursos? todos pra quem nem sabe o que são parenteses?
+ou fazemos um para os que já tem o treinamento básico?
+
 * **Introdução ao Emacs Lisp:** noções básicas de Emacs Lisp, e construção de um modo interativo baseado no pacote `comint` [ voluntário: jpellegrini ]
 * **Introdução ao Common Lisp**?
+* **Introdução ao Scheme**?
 * **Construindo seu próprio Lisp**?
+
 
 ## Palestras
 
-* Explorando continuações em Scheme e Common Lisp [ jpellegrini -- talvez, se conseguir organizar ]
+* **Explorando continuações em Scheme e Common Lisp** [ jpellegrini -- talvez, se conseguir organizar ]
 
 # Cronograma
 
