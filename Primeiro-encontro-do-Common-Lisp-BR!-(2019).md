@@ -17,6 +17,12 @@ requisito: saber programar; disposição e ausência de preconceito para conhece
 
 * **Explorando continuações em Scheme e Common Lisp** [ jpellegrini -- talvez, se conseguir organizar ]
 
+## Competição
+
+* **Obscured Lisp Programming Contest**?
+* **Brazilian Lisp game jam**?
+* **Open Source Lisp Bug-squashing competition**?
+
 ## Culturais
 
 # Cronograma
