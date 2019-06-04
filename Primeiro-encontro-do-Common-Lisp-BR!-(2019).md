@@ -16,6 +16,7 @@ requisito: saber programar; disposição e ausência de preconceito para conhece
 ## Palestras
 
 * **Explorando continuações em Scheme e Common Lisp** [ **experienced** ] [ jpellegrini -- talvez, se conseguir organizar ]
+* **Lisp em roteadores sem fio** [ **experienced** ] [ jpellegrini ] como fazer, e um pouco das dificuldades encontradas (e porque ainda não consegui fazer um Common Lisp rodar nesses dispositivos)
 
 ## Competição
 
