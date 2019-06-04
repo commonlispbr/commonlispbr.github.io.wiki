@@ -28,6 +28,19 @@ requisito: saber programar; disposição e ausência de preconceito para conhece
 
 # Cronograma
 
+* quantos minicursos e palestras?
+* não dá pra ter coisas em paralelo, somos muito poucos
+
+|       | dia 1      | dia 2     |
+|-------|------------|-----------|
+| 9:00  | curso 1    | competição|
+| 12:00 | pizza      | pizza     |
+| 13:00 | palestra 1 | palestra  |
+| 13:30 | palestra 2 | palestra  |
+| 14:00 | palestra 3 | palestra  |
+| 14:30 |            | curso 2   |
+| 15:00 | competição |           |
+
 # Palestrantes
 
 # Ideias Avulsas
