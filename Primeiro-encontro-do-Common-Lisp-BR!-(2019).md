@@ -5,17 +5,17 @@
 para que público seriam os cursos? todos pra quem nem sabe o que são parenteses?
 ou fazemos um para os que já tem o treinamento básico?
 
-* **Introdução ao Emacs Lisp:** noções básicas de Emacs Lisp, e construção de um modo interativo baseado no pacote `comint`.
+* **Introdução ao Emacs Lisp:** [ **básico** ] noções básicas de Emacs Lisp, e construção de um modo interativo baseado no pacote `comint`.
 requisito: saber programar; disposição e ausência de preconceito para conhecer um editor/IDE/sistema-operacional diferente.
 [ voluntário: **jpellegrini** ]
-* **Introdução ao Common Lisp**?
-* **Introdução ao Scheme**?
-* **Construindo seu próprio Lisp**? (duas opções: um interpretador, para algo mais cinceitual; ou um compilador -- uma versão stripped-down e mais mào-na-massa do 90-minute-Scheme-to-C-compiler)
+* **Introdução ao Common Lisp**? [ **básico** ] -- este é imprescindível!
+* **Introdução ao Scheme**? [ **básico** ]
+* **Construindo seu próprio Lisp**? [ **avançado** ](duas opções: um interpretador, para algo mais conceitual; ou um compilador -- uma versão stripped-down e mais mão-na-massa do 90-minute-Scheme-to-C-compiler)
 
 
 ## Palestras
 
-* **Explorando continuações em Scheme e Common Lisp** [ jpellegrini -- talvez, se conseguir organizar ]
+* **Explorando continuações em Scheme e Common Lisp** [ **experienced** ] [ jpellegrini -- talvez, se conseguir organizar ]
 
 ## Competição
 
