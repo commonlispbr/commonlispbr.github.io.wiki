@@ -61,3 +61,5 @@ beginners
 experienced
 advanced
 Pra termos uma ideia melhor do público alvo
+
+> jpellegrini: Precisamos definir coisas operacionais. Todo mundo vai trazer note?  (nota: aqui a rede é de 127V)
