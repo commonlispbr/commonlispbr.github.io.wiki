@@ -13,7 +13,6 @@ ou fazemos um para os que já tem o treinamento básico?
 requisito: saber programar; disposição e ausência de preconceito para conhecer um editor/IDE/sistema-operacional diferente.
 [ voluntário: **jpellegrini** ]
 * **Introdução ao Common Lisp**? [ **básico** ] -- este é imprescindível!
-* **Introdução ao Scheme**? [ **básico** ]
 * **Construindo seu próprio Lisp**? [ **avançado** ](duas opções: um interpretador, para algo mais conceitual; ou um compilador -- uma versão stripped-down e mais mão-na-massa do 90-minute-Scheme-to-C-compiler)
 
 
