@@ -1,6 +1,6 @@
 # IMPORTANTE: LEIA ANTES DE PROPOR ATIVIDADES!
 
-Queremos que este seja um encontro com foco em **Common Lisp**. Embora seja muito legal ter atividades com Scheme, Clojure, Emacs Lisp e outros Lisps (newlisp, Picolisp, Autolisp, Whatever-LISP), entendemos que o grupo é essencialmente de Common Lisp. Teremos algumas atividades sobre outros Lisps, mas não queremos que sejam a maioria.
+Queremos que este seja um encontro com foco em **Common Lisp**. Embora seja muito legal ter atividades com Scheme, Clojure, Emacs Lisp e outros Lisps (newlisp, Picolisp, Autolisp, Whatever-LISP), entendemos que o grupo é essencialmente de Common Lisp. Teremos algumas atividades sobre outros Lisps, mas não queremos que sejam a maioria, pois isso desvirtuaria a própria existência do grupo e da conferência.
 
 # Atividades
 
